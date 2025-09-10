@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio Lazaro | Desenvolvedor Web & Técnico Informático</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/animejs/lib/anime.iife.min.js"></script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(90deg, #3b82f6, #8b5cf6);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .skill-pill:hover {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <span class="text-xl font-bold gradient-text">DevPortfolio</span>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-gray-700 hover:text-indigo-600 transition">Início</a>
+                    <a href="#about" class="text-gray-700 hover:text-indigo-600 transition">Sobre</a>
+                    <a href="#skills" class="text-gray-700 hover:text-indigo-600 transition">Habilidades</a>
+                    <a href="#projects" class="text-gray-700 hover:text-indigo-600 transition">Projetos</a>
+                    <a href="#contact" class="text-gray-700 hover:text-indigo-600 transition">Contato</a>
+                </div>
+                <div class="md:hidden flex items-center">
+                    <button id="menu-btn" class="text-gray-700">
+                        <i data-feather="menu"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-3 px-4">
+            <a href="#home" class="block py-2 text-gray-700 hover:text-indigo-600 transition">Início</a>
+            <a href="#about" class="block py-2 text-gray-700 hover:text-indigo-600 transition">Sobre</a>
+            <a href="#skills" class="block py-2 text-gray-700 hover:text-indigo-600 transition">Habilidades</a>
+            <a href="#projects" class="block py-2 text-gray-700 hover:text-indigo-600 transition">Projetos</a>
+            <a href="#contact" class="block py-2 text-gray-700 hover:text-indigo-600 transition">Contato</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="pt-24 pb-16 md:pt-32 md:pb-24 px-4 sm:px-6 lg:px-8 bg-gradient-to-r from-blue-50 to-purple-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 mb-10 md:mb-0" data-aos="fade-right">
+                    <h1 class="text-4xl md:text-5xl font-bold text-gray-800 mb-4">Olá, eu sou <span class="gradient-text">Lazaro Antonio Machava</span></h1>
+                    <h2 class="text-2xl md:text-3xl font-semibold text-gray-600 mb-6">Desenvolvedor Web & Técnico Informático</h2>
+                    <p class="text-gray-600 mb-8 max-w-lg">Transformo ideias em soluções digitais funcionais e elegantes. Especializado em desenvolvimento web e suporte técnico em TI.</p>
+                    <div class="flex space-x-4">
+                        <a href="#contact" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition shadow-md">Contate-me</a>
+                        <a href="#projects" class="border border-indigo-600 text-indigo-600 hover:bg-indigo-50 px-6 py-3 rounded-lg font-medium transition">Ver Projetos</a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center" data-aos="fade-left">
+                    <div class="relative">
+                        <div class="w-64 h-64 md:w-80 md:h-80 bg-indigo-100 rounded-full overflow-hidden border-4 border-white shadow-xl">
+                            <img src="https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="João Silva" class="w-full h-full object-cover">
+                        </div>
+                        <div class="absolute -bottom-5 -right-5 bg-white p-4 rounded-lg shadow-md">
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 p-2 rounded-full mr-2">
+                                    <i data-feather="code" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <span class="font-medium text-gray-700">2+ Anos Exp.</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-12" data-aos="fade-up">Sobre Mim</h2>
+            <div class="md:flex items-center">
+                <div class="md:w-1/3 mb-10 md:mb-0 flex justify-center" data-aos="fade-right">
+                    <div class="bg-gray-100 p-6 rounded-xl shadow-inner">
+                        <img src="perfil gradu.jpg" alt="Trabalhando" class="rounded-lg shadow-md w-full max-w-xs">
+                    </div>
+                </div>
+                <div class="md:w-2/3 md:pl-12" data-aos="fade-left">
+                    <p class="text-gray-600 mb-6">
+                        Sou um profissional apaixonado por tecnologia com experiência em desenvolvimento web e suporte técnico em informática. Minha jornada começou há mais de 5 anos quando me formei em Análise e Desenvolvimento de Sistemas.
+                    </p>
+                    <p class="text-gray-600 mb-6">
+                        Como desenvolvedor web, crio aplicações modernas e responsivas utilizando as melhores tecnologias do mercado. Como técnico informático, ofereço soluções práticas para problemas de hardware e software, garantindo a melhor experiência para os usuários.
+                    </p>
+                    <p class="text-gray-600 mb-8">
+                        Acredito que a tecnologia deve ser acessível e útil para todos, e é isso que me motiva a criar soluções que realmente fazem a diferença na vida das pessoas e nos negócios.
+                    </p>
+                    <div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <div class="flex items-center">
+                                <div class="bg-indigo-100 p-2 rounded-full mr-3">
+                                    <i data-feather="award" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-800">50+ Projetos</h3>
+                                    <p class="text-sm text-gray-500">Completados</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <div class="flex items-center">
+                                <div class="bg-purple-100 p-2 rounded-full mr-3">
+                                    <i data-feather="users" class="text-purple-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-800">30+ Clientes</h3>
+                                    <p class="text-sm text-gray-500">Satisfeitos</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="bg-gray-50 p-4 rounded-lg border border-gray-200">
+                            <div class="flex items-center">
+                                <div class="bg-blue-100 p-2 rounded-full mr-3">
+                                    <i data-feather="clock" class="text-blue-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h3 class="font-semibold text-gray-800">24/7</h3>
+                                    <p class="text-sm text-gray-500">Suporte</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4" data-aos="fade-up">Minhas Habilidades</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12" data-aos="fade-up">Tecnologias e ferramentas que domino e utilizo diariamente para criar soluções incríveis.</p>
+            
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Development Skills -->
+                <div data-aos="fade-right">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <div class="flex items-center mb-6">
+                            <div class="bg-indigo-100 p-3 rounded-full mr-4">
+                                <i data-feather="code" class="text-indigo-600 w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Desenvolvimento Web</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium transition">HTML5</span>
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium transition">CSS3</span>
+                            <span class="skill-pill bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full text-sm font-medium transition">JavaScript</span>
+                            <span class="skill-pill bg-blue-600 text-white px-4 py-2 rounded-full text-sm font-medium transition">React</span>
+                            <span class="skill-pill bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-medium transition">Node.js</span>
+                            <span class="skill-pill bg-purple-100 text-purple-800 px-4 py-2 rounded-full text-sm font-medium transition">Tailwind CSS</span>
+                            <span class="skill-pill bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium transition">Git</span>
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full text-sm font-medium transition">Firebase</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- IT Skills -->
+                <div data-aos="fade-left">
+                    <div class="bg-white p-6 rounded-xl shadow-sm border border-gray-100">
+                        <div class="flex items-center mb-6">
+                            <div class="bg-purple-100 p-3 rounded-full mr-4">
+                                <i data-feather="cpu" class="text-purple-600 w-6 h-6"></i>
+                            </div>
+                            <h3 class="text-xl font-semibold text-gray-800">Técnico Informático</h3>
+                        </div>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="skill-pill bg-gray-100 text-gray-800 px-4 py-2 rounded-full text-sm font-medium transition">Manutenção de Hardware</span>
+                            <span class="skill-pill bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium transition">Redes de Computadores</span>
+                            <span class="skill-pill bg-green-100 text-green-800 px-4 py-2 rounded-full text-sm font-medium transition">Sistemas Operacionais</span>
+                            <span class="skill-pill bg-red-100 text-red-800 px-4 py-2 rounded-full text-sm font-medium transition">Segurança da Informação</span>
+                            <span class="skill-pill bg-indigo-100 text-indigo-800 px-4 py-2 rounded-full text-sm font-medium transition">Virtualização</span>
+                            <span class="skill-pill bg-yellow-100 text-yellow-800 px-4 py-2 rounded-full text-sm font-medium transition">Backup & Recovery</span>
+                            <span class="skill-pill bg-teal-100 text-teal-800 px-4 py-2 rounded-full text-sm font-medium transition">Cloud Computing</span>
+                            <span class="skill-pill bg-pink-100 text-pink-800 px-4 py-2 rounded-full text-sm font-medium transition">Suporte Técnico</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 px-4 sm:px-6 lg:px-8 bg-white">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4" data-aos="fade-up">Meus Projetos</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12" data-aos="fade-up">Alguns dos trabalhos que desenvolvi recentemente, combinando design e funcionalidade.</p>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 transition duration-300" data-aos="fade-up">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="E-commerce Platform" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-semibold text-gray-800">Plataforma E-commerce</h3>
+                            <span class="bg-indigo-100 text-indigo-800 text-xs px-2 py-1 rounded-full">Web</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Solução completa de e-commerce com carrinho de compras, pagamentos e painel administrativo.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">React</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">Node.js</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">MongoDB</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm flex items-center">
+                            Ver Detalhes <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 transition duration-300" data-aos="fade-up" data-aos-delay="100">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="IT Management System" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-semibold text-gray-800">Sistema de Gestão de TI</h3>
+                            <span class="bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full">Desktop</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Sistema para gerenciamento de ativos de TI, tickets de suporte e inventário de hardware.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">Electron</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">SQLite</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">Python</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm flex items-center">
+                            Ver Detalhes <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-md border border-gray-100 transition duration-300" data-aos="fade-up" data-aos-delay="200">
+                    <div class="h-48 overflow-hidden">
+                        <img src="https://images.unsplash.com/photo-1559028012-481c04fa702d?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Portfolio Website" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-3">
+                            <h3 class="text-xl font-semibold text-gray-800">Website Portfólio</h3>
+                            <span class="bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">Web</span>
+                        </div>
+                        <p class="text-gray-600 mb-4">Website pessoal responsivo com galeria de projetos e sistema de contato integrado.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">HTML5</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">CSS3</span>
+                            <span class="bg-gray-100 text-gray-800 px-2 py-1 rounded-full text-xs">JavaScript</span>
+                        </div>
+                        <a href="#" class="text-indigo-600 hover:text-indigo-800 font-medium text-sm flex items-center">
+                            Ver Detalhes <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12" data-aos="fade-up">
+                <a href="#" class="inline-flex items-center px-6 py-3 border border-indigo-600 text-indigo-600 hover:bg-indigo-50 rounded-lg font-medium transition">
+                    Ver Todos os Projetos <i data-feather="chevron-right" class="ml-2 w-5 h-5"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 px-4 sm:px-6 lg:px-8 bg-gray-50">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-3xl font-bold text-center text-gray-800 mb-4" data-aos="fade-up">Vamos Trabalhar Juntos</h2>
+            <p class="text-center text-gray-600 max-w-2xl mx-auto mb-12" data-aos="fade-up">Entre em contato para discutir seu projeto ou solicitar serviços de suporte técnico.</p>
+            
+            <div class="grid md:grid-cols-2 gap-12">
+                <div data-aos="fade-right">
+                    <form class="bg-white p-8 rounded-xl shadow-sm border border-gray-100">
+                        <div class="mb-6">
+                            <label for="name" class="block text-gray-700 font-medium mb-2">Seu Nome</label>
+                            <input type="text" id="name" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        </div>
+                        <div class="mb-6">
+                            <label for="email" class="block text-gray-700 font-medium mb-2">Seu Email</label>
+                            <input type="email" id="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                        </div>
+                        <div class="mb-6">
+                            <label for="subject" class="block text-gray-700 font-medium mb-2">Assunto</label>
+                            <select id="subject" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition">
+                                <option value="">Selecione um assunto</option>
+                                <option value="web">Desenvolvimento Web</option>
+                                <option value="it">Suporte Técnico</option>
+                                <option value="consulting">Consultoria</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                        <div class="mb-6">
+                            <label for="message" class="block text-gray-700 font-medium mb-2">Mensagem</label>
+                            <textarea id="message" rows="5" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-indigo-500 outline-none transition"></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-lg font-medium transition shadow-md">
+                            Enviar Mensagem
+                        </button>
+                    </form>
+                </div>
+                
+                <div data-aos="fade-left">
+                    <div class="bg-white p-8 rounded-xl shadow-sm border border-gray-100 h-full">
+                        <h3 class="text-xl font-semibold text-gray-800 mb-6">Informações de Contato</h3>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-indigo-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                    <i data-feather="mail" class="text-indigo-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-700 mb-1">Email</h4>
+                                    <a href="lazaromachava500@gmail.com" class="text-indigo-600 hover:text-indigo-800">lazaromachava500@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-green-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                    <i data-feather="phone" class="text-green-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-700 mb-1">Telefone</h4>
+                                    <a href="tel:(+258) 842205987 | 872605987 " class="text-gray-600 hover:text-indigo-800">(+258) 842205987 | 872605987</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                    <i data-feather="map-pin" class="text-blue-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-700 mb-1">Localização</h4>
+                                    <p class="text-gray-600">Cidade de Maputo-Bairro Luis Cabral - Mocambique</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="bg-purple-100 p-3 rounded-full mr-4 flex-shrink-0">
+                                    <i data-feather="clock" class="text-purple-600 w-5 h-5"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-medium text-gray-700 mb-1">Horário de Trabalho</h4>
+                                    <p class="text-gray-600">Segunda a Sexta: 9h às 18h</p>
+                                    <p class="text-gray-600">Plantão: Sábados 9h às 14h</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-8">
+                            <h4 class="font-medium text-gray-700 mb-4">Redes Sociais</h4>
+                            <div class="flex space-x-4">
+                                <a href="#" class="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition">
+                                    <i data-feather="github" class="text-gray-700 w-5 h-5"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition">
+                                    <i data-feather="linkedin" class="text-gray-700 w-5 h-5"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition">
+                                    <i data-feather="twitter" class="text-gray-700 w-5 h-5"></i>
+                                </a>
+                                <a href="#" class="bg-gray-100 hover:bg-gray-200 p-3 rounded-full transition">
+                                    <i data-feather="instagram" class="text-gray-700 w-5 h-5"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex md:justify-between md:items-center">
+                <div class="mb-6 md:mb-0">
+                    <span class="text-xl font-bold gradient-text">DevPortfolio</span>
+                    <p class="text-gray-400 mt-2 max-w-md">Transformando ideias em realidade digital através de desenvolvimento web e soluções técnicas em informática.</p>
+                </div>
+                <div class="grid grid-cols-2 gap-8 sm:grid-cols-3">
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 uppercase tracking-wider mb-4">Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#home" class="text-gray-400 hover:text-white transition">Início</a></li>
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition">Sobre</a></li>
+                            <li><a href="#skills" class="text-gray-400 hover:text-white transition">Habilidades</a></li>
+                            <li><a href="#projects" class="text-gray-400 hover:text-white transition">Projetos</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition">Contato</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 uppercase tracking-wider mb-4">Serviços</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Desenvolvimento Web</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Manutenção de Computadores</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Redes de Computadores</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Consultoria em TI</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-sm font-semibold text-gray-300 uppercase tracking-wider mb-4">Legal</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Política de Privacidade</a></li>
+                            <li><a href="#" class="text-gray-400 hover:text-white transition">Termos de Serviço</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-8 pt-8 border-t border-gray-700 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-400 text-sm">© 2023 Lazaro Antonio Machava. Todos os direitos reservados.</p>
+                <div class="mt-4 md:mt-0">
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm mr-4">Termos</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm mr-4">Privacidade</a>
+                    <a href="#" class="text-gray-400 hover:text-white transition text-sm">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-btn').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+            this.innerHTML = menu.classList.contains('hidden') ? 
+                '<i data-feather="menu"></i>' : '<i data-feather="x"></i>';
+            feather.replace();
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+                
+                // Close mobile menu if open
+                const mobileMenu = document.getElementById('mobile-menu');
+                if (!mobileMenu.classList.contains('hidden')) {
+                    mobileMenu.classList.add('hidden');
+                    document.getElementById('menu-btn').innerHTML = '<i data-feather="menu"></i>';
+                    feather.replace();
+                }
+            });
+        });
+
+        // Initialize animations
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+
+        // Replace feather icons
+        feather.replace();
+    </script>
+</body>
+</html>
